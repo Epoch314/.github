@@ -2,33 +2,27 @@
 
 [![GitHub Org](https://img.shields.io/badge/Epoch314-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epoch314)
 [![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
-[![Slack](https://img.shields.io/badge/Slack-Join-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://join.slack.com/t/epoch314)
-[![X](https://img.shields.io/badge/@Epoch314-black?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/Epoch314)
+[![X](https://img.shields.io/badge/@Epoch314-black?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/IamEpoch314)
 
+**The signal on Telco AI.**
 
-## About Us
-
-**Epoch314** is an open source community dedicated to engineering the next generation of connected, 
-intelligent and autonomous systems. Our work spans: 5G, Cloud Native, Automation, Distributed 
-Systems, AI
+Epoch314 is an open community mapping AI for telecom networks: telecom LLMs, benchmarks, datasets, AI-RAN/O-RAN, agents, context governance and field evidence. Curated, sourced, anti-hype.
 
 ## Current Projects
 
-| Project                 | Description                                                                                                                                                                                                |
-|:------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **tutorials**           | Hands-on labs covering Linux containers (Docker), SDN, container orchestration, 5G technologies, network automation, and distributed systems design patterns (microservices, pub/sub, cluster management). |
-| **awesome-telco-cloud** | A curated list of resources, tools, and best practices for cloud-native telecommunications, including 5G, Open RAN, and edge computing.                                                                    |
-
-Explore all repositories [here](https://github.com/Epoch314)
-
+| Project | Description |
+|---|---|
+| **awesome-telco-ai** | The open map of Telco AI: models, benchmarks, datasets, AI-RAN/O-RAN, agents, context governance and field evidence. |
+| **tutorials** | Hands-on labs covering Linux containers (Docker), SDN, container orchestration, 5G technologies, network automation, and distributed systems design patterns. |
+| **awesome-telco-cloud** | A curated list of resources, tools, and best practices for cloud-native telecommunications, including 5G, Open RAN, and edge computing. |
 
 ## Guiding Principles
 
 - Research-driven engineering
 - Open by default
 - Community first
-
+- Field numbers over vendor theatre
 
 ## Join the Epoch
 
-We welcome contributors, early adopters, and collaborators.
+We welcome contributors, early adopters, and collaborators. Start with an open issue in awesome-telco-ai, or follow Telco AI Radar on X: @IamEpoch314.
